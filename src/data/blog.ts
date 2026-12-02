@@ -8,12 +8,33 @@ export interface BlogPost {
   category: string;
   readTime: string;
   date: string;
+  publishedISO?: string;
   author: string;
   imageUrl: string;
   keywords: string[];
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    "slug": "corte-masculino-capacete-cic",
+    "title": "Corte masculino no CIC: como escolher um estilo para quem usa capacete",
+    "metaTitle": "Corte para quem usa capacete no CIC | Gustavinho do Corte",
+    "metaDescription": "Veja como escolher o topo, a altura do degradê e a transição da barba se você usa capacete. Guia do Gustavinho do Corte, no CIC em Curitiba.",
+    "excerpt": "Usa capacete no dia a dia? Veja o que combinar com o barbeiro para ajeitar o corte depois do trajeto.",
+    "category": "Corte Masculino",
+    "readTime": "3 min de leitura",
+    "date": "2 de dezembro de 2026",
+    "publishedISO": "2026-12-02",
+    "author": "Gustavo",
+    "imageUrl": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=800&auto=format&fit=crop",
+    "keywords": [
+      "corte masculino CIC",
+      "corte para quem usa capacete",
+      "degradê Curitiba",
+      "barbearia no CIC"
+    ],
+    "content": "Usa capacete para ir ao trabalho ou entregar pedidos em Curitiba? Escolha um corte que você consiga ajeitar na rotina, sem depender do acabamento feito na cadeira. Antes de cortar, conte ao barbeiro quanto tempo costuma ficar com o capacete e como prefere usar o cabelo ao chegar.\n\nOlhe para o comprimento do topo. Um topo mais curto costuma pedir menos ajuste; um mais comprido dá espaço para mudar a direção dos fios, mas pode marcar mais quando você tira o capacete. Se quiser manter comprimento, mostre como o cabelo fica sem produto e pergunte como ajeitá-lo com os dedos.\n\nCompare a altura do degradê. Se gosta de um contorno discreto, peça para discutir um degradê baixo. Se prefere laterais bem curtas, combine até onde a transição deve subir. Leve uma foto de frente e outra de perfil: a lateral nem sempre fica visível na primeira imagem.\n\nJá usa barba? Mostre a altura que você mantém nas costeletas. Dá para conversar sobre uma transição suave entre o cabelo e a barba ou preservar os dois contornos separados, de acordo com a sua preferência.\n\nAntes de sair, peça para ver a nuca e confira se consegue repetir o acabamento sozinho. Para a próxima visita, uma foto do resultado em luz natural ajuda a explicar o que vale manter ou ajustar. O Gustavinho do Corte atende na Cidade Industrial de Curitiba (CIC), na Rua Desembargador Cid Campelo, 5212. Confira os serviços e horários antes de agendar."
+  },
   {
     slug: "planos-mensais-barbearia",
     title: "Planos Mensais de Barbearia: Economize até R$ 150 por Mês",
