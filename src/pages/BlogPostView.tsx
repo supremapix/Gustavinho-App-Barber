@@ -24,7 +24,7 @@ export default function BlogPostView() {
           "headline": post.title,
           "description": post.metaDescription || post.excerpt,
           "image": post.imageUrl,
-          "datePublished": "2026-08-01",
+          "datePublished": post.publishedISO || "2026-08-01",
           "author": {
             "@type": "Person",
             "name": post.author || "Gustavo"
