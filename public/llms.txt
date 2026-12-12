@@ -30,3 +30,6 @@ A Gustavinho do Corte fica na Rua Desembargador Cid Campelo, 5212, Cidade Indust
 - [Serviços](https://www.barbeiro.curitiba.br/servicos): catálogo detalhado de cabelo e barba.
 - [Bairros Atendidos](https://www.barbeiro.curitiba.br/bairros): lista completa de 126 bairros e vilas de Curitiba e CIC.
 - [Blog](https://www.barbeiro.curitiba.br/blog): guia de estilos, cuidados masculinos e planos mensais.
+
+- [Barbeiro perto de mim no CIC](https://www.barbeiro.curitiba.br/barbeiro-perto-de-mim/): para quem procura barbeiro perto, no CIC e num raio de 10 km.
+- [Barbearia no CIC e região](https://www.barbeiro.curitiba.br/barbearia-no-cic-e-regiao/): bairros atendidos e primeira visita.
