@@ -102,10 +102,10 @@ Consulte o barbeiro Gustavo no CIC para uma avaliação capilar gratuita e escol
     keywords: ["luzes cabelo masculino", "platinado masculino curitiba", "nevou cic"],
     content: `As luzes e o estilo platinado (o famoso *nevou*) continuam em alta no visual masculino curitibano. No entanto, descolorir o cabelo exige técnicas corretas para preservar o couro cabeludo e os fios.
 
-### Luzes Masculinas (R$ 100,00)
+### Luzes Masculinas (R$ 250,00)
 As luzes na touca ou no papel criam pontos de iluminação e contraste no topo do cabelo, trazendo estilo sem mudar radicalmente a cor base.
 
-### Platinado Global / Nevou (R$ 120,00)
+### Platinado Global / Nevou (R$ 250,00)
 O platinado total exige descoloração homogênea até o fundo de clareamento correto, seguida de matização com pigmentos prateados ou perolados.
 
 ### Cuidados Pós-Química

@@ -23,7 +23,7 @@ export const FAQ_DATA: FAQItem[] = [
   },
   {
     question: "Quais serviços a barbearia oferece?",
-    answer: "Oferecemos Corte Masculino (R$ 35), Barba Completa/Barboterapia (R$ 30), Combo Corte + Barba (R$ 60), Sobrancelha Navalhada (R$ 15), Acabamento/Pezinho (R$ 15), Platinado/Nevou (R$ 120), Pigmentação (R$ 25) e Selagem/Botox Capilar (R$ 70)."
+    answer: "Oferecemos Corte Masculino (R$ 35), Barba Completa/Barboterapia (R$ 30), Combo Corte + Barba (R$ 60), Sobrancelha Navalhada (R$ 20), Acabamento/Pezinho (R$ 15), Luzes (R$ 250), Platinado/Nevou (R$ 250), Pigmentação (R$ 25) e Selagem/Botox Capilar (R$ 70)."
   },
   {
     question: "Como funcionam os planos mensais de assinatura?",
