@@ -2,6 +2,7 @@ export interface FAQItem {
   question: string;
   answer: string;
   category?: string;
+  showPriceLink?: boolean;
 }
 
 export const FAQ_DATA: FAQItem[] = [
@@ -11,7 +12,8 @@ export const FAQ_DATA: FAQItem[] = [
   },
   {
     question: "Qual é o valor do corte de cabelo e da barba?",
-    answer: "O corte masculino individual custa R$ 35,00. A barba completa / barboterapia custa R$ 30,00. O combo promocional Corte + Barba sai por R$ 60,00."
+    answer: "A tabela de preços do site reúne os valores do corte masculino, da barba completa e do combo cabelo + barba.",
+    showPriceLink: true
   },
   {
     question: "Qual o horário de funcionamento da barbearia? Atende sábado?",
@@ -23,7 +25,8 @@ export const FAQ_DATA: FAQItem[] = [
   },
   {
     question: "Quais serviços a barbearia oferece?",
-    answer: "Oferecemos Corte Masculino (R$ 35), Barba Completa/Barboterapia (R$ 30), Combo Corte + Barba (R$ 60), Sobrancelha Navalhada (R$ 20), Acabamento/Pezinho (R$ 15), Luzes (R$ 250), Platinado/Nevou (R$ 250), Pigmentação (R$ 25) e Selagem/Botox Capilar (R$ 70)."
+    answer: "A barbearia oferece corte masculino, barboterapia, combo cabelo + barba, sobrancelha, acabamento, luzes, platinado, pigmentação e selagem. Para consultar valores, veja a tabela de preços.",
+    showPriceLink: true
   },
   {
     question: "Como funcionam os planos mensais de assinatura?",

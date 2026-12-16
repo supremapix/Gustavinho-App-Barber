@@ -48,6 +48,11 @@ export default function FaqView() {
 
               <div id={`faq-answer-${idx}`} role="region" aria-labelledby={`faq-question-${idx}`} hidden={!isOpen} className="px-5 pb-5 pt-0 text-[17px] text-[#a1a1aa] leading-relaxed border-t border-[#27272a]/60 pt-3 font-normal">
                   {item.answer}
+                  {item.showPriceLink && (
+                    <Link to="/precos" className="mt-2 inline-flex min-h-[44px] items-center font-semibold text-[#e4c865] underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e4c865]">
+                      Ver tabela de preços
+                    </Link>
+                  )}
                 </div>
             </div>
           );
