@@ -1,0 +1,13 @@
+{
+  "name": "Gustavinho do Corte — Barbearia no CIC",
+  "short_name": "Gustavinho",
+  "description": "Barbearia no CIC em Curitiba. Corte masculino, barba, platinado e planos mensais com agendamento online.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#0f0f0f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "https://img.supremasite.com.br/logo-barberaria-cwb.webp", "sizes": "any", "type": "image/webp", "purpose": "any" }
+  ]
+}
